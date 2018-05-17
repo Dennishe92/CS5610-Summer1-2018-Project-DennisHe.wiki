@@ -26,8 +26,23 @@
  4. Data sources:
     1) Yummly, which is a food recipe API.
     2) Edaman, which is a recipe search API.
+    3) Open Food Facts, which is a food products database API.
 
-#Topic 3:
+#Topic 3: PhotoMe
+ 1. Problem statement:
+    It is hard to find quality and meaningful photos on the internet.
+ 2. Target audience:
+    People who are interested in high quality photos and photographers.
+ 3. Solution proposal:
+    We provide a platform where users could view high quality photos and purchase high quality unique photos or 
+    book photographers for significant events.
+ 4. Data sources:
+    1) Pixabay, which is a Photography API.
+    2) Pixhost, which can upload images, photos and galleries.
+    3) Getty Images, which can build applications using the world's most powerful imagery.
+
+
+
 
 
 
