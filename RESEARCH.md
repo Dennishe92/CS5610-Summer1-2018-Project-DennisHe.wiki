@@ -28,7 +28,7 @@
     2) Edaman, which is a recipe search API.
     3) Open Food Facts, which is a food products database API.
 
-#Topic 3: PhotoMe
+#Topic 3: TimeCatcher
  1. Problem statement:
     It is hard to find quality and meaningful photos on the internet.
  2. Target audience:
