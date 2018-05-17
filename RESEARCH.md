@@ -13,7 +13,7 @@
     2) Tripadvisor API. On the homepage, we will show some activities people may think it is interesting using the
        data from Tripadvisor API. 
 
-#Topic 2: 
+#Topic 2: MiCook
  1. Problem statement:
     Young people, especially people after generation X, does not have the skill set of cooking, leading to 
     excessive spending on food at restaurants. 
