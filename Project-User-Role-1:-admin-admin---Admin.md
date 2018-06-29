@@ -1,0 +1,1 @@
+The admin has the ability to view all recipes likes by customers, all products creates by sellers, and all order that are placed / reviewed by customers/delivery man. the admin is also able to delete orders and products. 
