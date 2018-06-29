@@ -1,0 +1,1 @@
+The seller role can create grocery products to be viewed and purchased by customers and be followed by customers
