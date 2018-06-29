@@ -1,0 +1,1 @@
+Once logged in as a Customer, we can navigate to search page. In this page we can type in any food recipe we want, for example, beef. And then when we click search, we will get to the search result page and in that page, we can see all the beef recipes which are fetched from some online API.
