@@ -1,0 +1,1 @@
+In the admin profile page, the admin can remove the user using the delete button besides the specific username.
