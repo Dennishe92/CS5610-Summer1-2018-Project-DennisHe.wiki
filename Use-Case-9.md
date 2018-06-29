@@ -1,0 +1,1 @@
+In admin profile, there is a user list. The admin can see all the users.
