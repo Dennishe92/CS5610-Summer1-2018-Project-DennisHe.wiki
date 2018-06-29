@@ -1,0 +1,1 @@
+In the admin profile page, the admin can change the existed user's name, password, phone, address, etc.
