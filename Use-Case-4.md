@@ -1,0 +1,1 @@
+For all kinds of user, they are able to see the domain objects which are related to them on their profile page. For example, when we logged in as a Customer, once we navigate to our profile page, we can see all the recipes we like, the seller we like and also the orders we made.
