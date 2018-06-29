@@ -1,0 +1,1 @@
+Once logged in as a Customer, he can navigate to the search page and search for the recipe he likes. There He can see the details of each recipe and click the "like" button if he likes this recipe.
