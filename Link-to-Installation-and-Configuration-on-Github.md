@@ -1,0 +1,2 @@
+
+Please download our frontend and backend in your local machine. And then build your heroku application based on the backend. Use the heroku application url information for configuration of hostname, password, schema, etc when connecting with mysql. Once you run the backend, you should be able to see all the tables in the mysql.
