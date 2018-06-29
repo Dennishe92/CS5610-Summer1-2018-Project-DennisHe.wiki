@@ -1,0 +1,1 @@
+In the admin profile page, admin can manually create user with the information of username and password.
