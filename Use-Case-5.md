@@ -1,0 +1,1 @@
+When a Seller is followed by some Customer, once navigating to the seller's profile, this seller can see the customer who is following him.
