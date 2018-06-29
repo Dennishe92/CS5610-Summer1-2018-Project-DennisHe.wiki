@@ -1,0 +1,1 @@
+The customer role can like recipes after searching, go to grocery market to place orders, and seller page to follow sellers. 
