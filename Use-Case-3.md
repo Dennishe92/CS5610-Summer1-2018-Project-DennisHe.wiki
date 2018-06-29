@@ -1,0 +1,1 @@
+When we are in the search result page, we can see all the recipes we are searching for. For each recipe, there is a "more info" button under it. Click this button, then we can navigate to the details page of this specific recipe.
