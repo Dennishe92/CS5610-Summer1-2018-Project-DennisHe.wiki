@@ -1,0 +1,1 @@
+We have three different kinds of users, Customer, Seller and Delivery. Especially, a Customer can follow a Seller. The way to do that is, once a Customer logged in, he is able to go to seller page in which he can see all the sellers there. He can click the follow button after each seller. And then when he comes back to the profile page, he can see the seller he follows. 
